@@ -6,7 +6,7 @@ An experimental chatbot built with Streamlit, LangGraph, a Mistral chat model, p
 
 ## Architecture
 
-![Chatbot architecture: agent session, memory, MCP tools, and LLMOps verification](https://github.com/github-copilot/chat/attachments/d6403313-30ba-4483-baae-9acd9496c375)
+<img width="1497" height="742" alt="image" src="https://github.com/user-attachments/assets/f388a8c5-b6d9-45b3-9fac-5a2aaa5416e5" />
 
 The diagram is organized into four parts, following one agent run from user input through context, tools, memory, and verification.
 
