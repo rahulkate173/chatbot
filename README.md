@@ -89,3 +89,6 @@ The exact environment variables depend on which integrations are enabled. See `.
 ## Contributing
 
 Issues and pull requests are welcome. Keep documentation aligned with the implementation and avoid committing credentials or private user data.
+
+## Folder architecture 
+[grok-chat](https://x.com/i/grok/share/c2hhcmQtMw_31ad8aeb-9b23-4096-bf80-2d3bbae9bcab)
