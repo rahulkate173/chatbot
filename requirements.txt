@@ -81,7 +81,7 @@ langsmith==0.10.9
 lxml==6.1.1
 markdown-it-py==4.2.0
 markupsafe==3.0.3
-mcp==1.28.1
+mcp==2.3.0
 mdurl==0.1.2
 more-itertools==11.1.0
 multidict==6.7.1
