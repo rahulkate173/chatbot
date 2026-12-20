@@ -114,7 +114,7 @@ python-dotenv==1.2.2
 python-multipart==0.0.32
 pywin32==312
 pywin32-ctypes==0.2.3
-pyyaml==6.0.3
+pyyaml==6.0.5
 referencing==0.37.0
 requests==2.34.2
 requests-toolbelt==1.0.0
